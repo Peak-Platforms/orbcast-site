@@ -1,7 +1,7 @@
 // Edit these values before deploying.
 window.ORBCAST = {
   // HLS playlist of the 24/7 program (from the Orbcast program server)
-  HLS_URL: "",
+  HLS_URL: "https://ingest.orbcast.live/hls/rpt-test/index.m3u8",
   // Link to the X live broadcast used for overflow viewers
   X_URL: "https://x.com/",
   // Max simultaneous viewers on the watch page before overflow to X
