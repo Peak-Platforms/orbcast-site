@@ -1,4 +1,4 @@
-// Edit these values before deploying.
+// Edit these values before deploying. (test)
 window.ORBCAST = {
   // HLS playlist of the 24/7 program (from the Orbcast program server)
   HLS_URL: "https://ingest.orbcast.live/hls/rpt-test/index.m3u8",
